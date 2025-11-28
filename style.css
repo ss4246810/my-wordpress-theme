@@ -1,0 +1,30 @@
+/**
+ * Theme Name: Suresh Portfolio
+ * Theme URI: https://github.com/ss4246810
+ * Description: Custom portfolio theme for Suresh Shrestha
+ * Version: 1.0
+ * Author: Suresh Shrestha
+ * Author URI: https://linkedin.com/in/suresh-shrestha-433413318
+ * Tags: portfolio, responsive, custom theme
+ */
+
+/* Basic CSS Reset and Global Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #fff;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
